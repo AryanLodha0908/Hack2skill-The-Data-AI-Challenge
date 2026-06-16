@@ -1,4 +1,6 @@
-# Redrob Hackathon - Intelligent Candidate Ranking
+# Redrob Hackathon : The Data & AI Challenge 
+
+# Recruiters AI : Intelligent Candidate Discovery & Ranking
 
 ## Team: Recruiters
 
