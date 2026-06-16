@@ -1,0 +1,68 @@
+
+
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "Recruiters"
+
+primary_contact:
+  name: "Aryan Lodha"
+  email: "aryanlodha0908@gmail.com"
+  phone: "+91-9636958438"
+
+team_members:
+  - name: "Aryan Lodha"
+    email: "aryanlodha0908@gmail.com"
+    role: "AI-ML Engineer & Data Analyst"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/AryanLodha0908/Hack2skill-The-Data-AI-Challenge"
+sandbox_link: "https://huggingface.co/spaces/AryanLodha0908/Redrob"
+reproduce_command: "python3 rank.py --input candidates.jsonl --output submission.csv --top 100"
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Local Windows Box"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11.4"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Gemini"
+
+ai_usage_summary: |
+  Used Gemini as an autonomous coding agent to generate the heuristic ranking logic, 
+  parse candidates, design scoring weights, and assemble the codebase. 
+
+# ============================================================================
+# Approach summary 
+# ============================================================================
+methodology_summary: |
+  Rule-based heuristic ranker optimized for CPU execution. Uses a multi-stage funnel:
+  1. Honeypot check for impossible skill durations and excluded roles.
+  2. Experience bounds filtering.
+  3. Weighted scoring based on technical keyword density (embeddings, vector DBs, eval metrics) in career histories, combined with Redrob behavioral signals (response rate, GitHub activity, completeness) and company profile types.
+  4. Dynamic natural-language reasoning string generation for the top 100 picks.
+  Executes in seconds.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
